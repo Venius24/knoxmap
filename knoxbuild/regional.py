@@ -617,13 +617,14 @@ RU_AREA_OVERRIDES = {
 #   1000-1600: long slabs, 5 in 48% and 4 in 23%, nine only 6% (Russia: half 9+);
 #   over 1600: five and four, then 9-12 and the odd 16.
 # Tagged buildings lean tall, so the tall end is thinned as for Russia. Houses
-# are one storey (60% up to 450 m2) or two; three is under 2%.
+# are one storey (60% up to 450 m2 where tagged; five of six untagged ones
+# checked by hand were one storey) or two; three is under 2%.
 KZ_AREA_OVERRIDES = {
     "apartment": ((450, (2, 2, 3, 4, 5, 5, 9, 12)),
                   (1000, (3, 4, 4, 4, 5, 5, 5, 9, 12)),
                   (1600, (4, 4, 5, 5, 5, 5, 9)),
                   (None, (4, 5, 5, 5, 9, 9, 12, 16))),
-    None: ((120, (1, 1, 1, 2)), (450, (1, 2)), (None, (2, 2, 2, 3))),
+    None: ((120, (1, 1, 1, 2)), (450, (1, 1, 2)), (None, (2, 2, 2, 3))),
 }
 _AREA_OVERRIDES = {"cn": CN_AREA_OVERRIDES, "gb": GB_AREA_OVERRIDES,
                    "ru": RU_AREA_OVERRIDES, "kz": KZ_AREA_OVERRIDES}
